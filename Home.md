@@ -12,4 +12,5 @@ XLOC - "Excel to Object Converter" is a utility for bi-directional convertion xl
 1. Call ReadToEnumerable(or Array) method and pass your class as generic paramether;
 
 ### See also
+* [[Samples]]
 * <https://msdn.microsoft.com/library/office/bb448854.aspx>
