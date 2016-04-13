@@ -5,6 +5,7 @@ XLOC - "Excel to Object Converter" is a utility for bi-directional convertion xl
 1. Declare new class that implements IxlCompatible interface;
 1. Declare required properties;
 1. Mark them by xlField attribute;
+
 ### Implement convertion
 1. In static methods of xlConverter choose convertion source: file or stream;
 1. If it necessary pass configuration object;
