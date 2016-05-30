@@ -4,9 +4,10 @@
  * [[Skiping mode]]
 * Declarations
  * [[XLOCConfiguration]]
- * [[CellReadingErrorEventArgs]]
- * [[SheetValidationErrorEventArgs]]
  * [[xlField]]
  * [[xlContentType]]
  * [[SkipModeEnum]]
+* Events arguments
+ * [[CellReadingError|CellReadingErrorEventArgs]]
+ * [[SheetValidationError|SheetValidationErrorEventArgs]]
 * [[Samples]]
