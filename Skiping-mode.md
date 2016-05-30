@@ -1,0 +1,6 @@
+#Skiping mode
+New([1.0.2.5](https://github.com/ConstKosyanov/xlOC-Excel-to-Object-Converter/releases/tag/1.0.2.5)) feature that allows configure data table start position.
+##Configuring
+There is two field in [[configuration object|XLOCConfiguration]]:
+* [[Enum|SkipModeEnum]] to confiure type;
+* Int to specify count of rows in manual mode;
