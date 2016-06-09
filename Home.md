@@ -1,5 +1,5 @@
 # Welcome to the XLOC wiki!
-XLOC - "Excel to Object Converter" is a utility for bi-directional convertion xlsx files to user defined classes.
+xlOC - "Excel to Object Converter" is a utility for bi-directional convertion xlsx files to user defined classes.
 ## How to use
 ### Prepare class for covertion
 1. Declare new class that implements IxlCompatible interface;
