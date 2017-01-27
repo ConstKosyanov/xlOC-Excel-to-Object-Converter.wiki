@@ -1,8 +1,8 @@
 #XLOC.XLOCConfiguration
 Configuration class for reader. Include next properties:
-* **EventHandler\<[[SheetValidationErrorEventArgs]]> ValidationFailureEvent** - calling on sheet missing some [[isRequired|xlField]] properties or there some exceptions on [[header|Header]] reading;
-* **EventHandler\<[[CellReadingErrorEventArgs]]> CellReadingErrorEvent** - calling where there is some problems with cell convertion;
-* **uint[] Sheets** - filltering sheets, if this parameter is not null, then will be converted only specified;
-* **bool ContinueOnRowReadingError** - if true, then on CellReadingErrorEvent convertion process will be interrupted;
-* **[[SkipModeEnum]] SkipMode** - declare skiping mode, default - None;
-* **int? SkipCount** - declare skiped rows count, uses only in manual skip mode;
+* **EventHandler\<[[SheetValidationErrorEventArgs]]> ValidationFailureEvent** - called when sheet is misses some [[isRequired|xlField]] properties or there is some [[header|Header]] reading exceptions;
+* **EventHandler\<[[CellReadingErrorEventArgs]]> CellReadingErrorEvent** - called when there is some problems with cell conversion;
+* **uint[] Sheets** - a sheets filter, if this parameter is not null, then will be converted only specified;
+* **bool ContinueOnRowReadingError** - interut conversion in case of reading error. if it's true then CellReadingError event conversion process will be interrupted;
+* **[[SkipModeEnum]] SkipMode** - declare skipping mode, default - None;
+* **int? SkipCount** - declare number of rows skiped, used only in manual skip mode;
