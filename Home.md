@@ -12,7 +12,7 @@ xlOC - "Excel to Object Converter" is a utility for bi-directional convertion xl
 1. If it necessary pass a [[configuration|XLOCConfiguration]] object;
 1. Call `ReadToEnumerable` or `ReadToArray` or `ReadToGroup` method and pass your class as generic paramether;
 
-#### [Import examples from tests](https://github.com/ConstKosyanov/xlOC-Excel-to-Object-Converter/blob/master/UnitTests/xlClassImportTester.cs)
+#### [Examples of import from tests](https://github.com/ConstKosyanov/xlOC-Excel-to-Object-Converter/blob/master/UnitTests/xlClassImportTester.cs)
 
 ### See also
 * [[Samples]]
