@@ -3,8 +3,8 @@
  * [[Skiping mode]]
 * Declarations
  * [[XLOCConfiguration]]
- * [[xlField]]
- * [[xlContentType]]
+ * [[XlField]]
+ * [[XlContentType]]
  * [[SkipModeEnum]]
 * Events arguments
  * [[CellReadingError|CellReadingErrorEventArgs]]
